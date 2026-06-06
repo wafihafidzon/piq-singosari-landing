@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesantren Ilmu Al Qur'an (PIQ) Singosari | Generasi Qurani Berwawasan ASWAJA</title>
+    <link href="output.css" rel="stylesheet">
+    <!-- Google Fonts: Plus Jakarta Sans & Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Theme, fonts & component styles are configured in input.css (compiled to output.css via Tailwind v4) -->
+</head>
+<body class="text-slate-800 selection:bg-accent-cyan selection:text-white">
+
+    <!-- Sticky Glassmorphism Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glassmorphism shadow-sm" id="main-header">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo & Brand -->
+                <a href="#" class="flex items-center space-x-3 group">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-primary-royal to-accent-cyan flex items-center justify-center text-white shadow-lg transition-transform group-hover:scale-105">
+                        <i class="fa-solid fa-mosque text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="block text-lg font-black text-primary-royal tracking-tight uppercase leading-none">PIQ Singosari</span>
+                        <span class="block text-[10px] font-bold text-accent-cyan tracking-widest mt-1">PESANTREN ILMU AL QUR'AN</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="#tentang" class="text-sm font-semibold text-slate-600 hover:text-primary-vibrant transition-colors">Selayang Pandang</a>
+                    <a href="#program" class="text-sm font-semibold text-slate-600 hover:text-primary-vibrant transition-colors">Program</a>
+                    <a href="#jadwal" class="text-sm font-semibold text-slate-600 hover:text-primary-vibrant transition-colors">Kegiatan & Wirid</a>
+                    <a href="#brosur" class="text-sm font-semibold text-slate-600 hover:text-primary-vibrant transition-colors">Brosur Resmi</a>
+                    <a href="#biaya" class="text-sm font-semibold text-slate-600 hover:text-primary-vibrant transition-colors">Simulasi PPDB</a>
+                </nav>
+
+                <!-- Header CTA Action Buttons -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <a href="https://wa.me/6282257183771" target="_blank" class="text-sm font-bold text-slate-700 hover:text-primary-royal transition-colors">
+                        <i class="fa-solid fa-phone mr-1.5 text-accent-cyan"></i> Hubungi Panitia
+                    </a>
+                    <a href="#daftar" class="px-5 py-2.5 bg-gradient-to-r from-primary-royal to-primary-vibrant text-white text-sm font-bold rounded-xl shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200">
+                        Daftar PPDB 2026/2027
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden">
+                    <button id="mobile-menu-btn" class="p-2.5 rounded-lg text-slate-600 hover:text-primary-royal hover:bg-slate-100 focus:outline-none transition-colors" aria-label="Toggle menu">
+                        <i class="fa-solid fa-bars-staggered text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dynamic Drawer Menu -->
+        <div id="mobile-drawer" class="lg:hidden border-t border-slate-100 bg-white/95 backdrop-blur-lg px-4 shadow-xl">
+            <a href="#tentang" class="block px-4 py-3 rounded-xl text-slate-700 hover:bg-slate-50 font-semibold transition-colors">Selayang Pandang</a>
+            <a href="#program" class="block px-4 py-3 rounded-xl text-slate-700 hover:bg-slate-50 font-semibold transition-colors">Program Pendidikan</a>
+            <a href="#jadwal" class="block px-4 py-3 rounded-xl text-slate-700 hover:bg-slate-50 font-semibold transition-colors">Kegiatan & Harian</a>
+            <a href="#brosur" class="block px-4 py-3 rounded-xl text-slate-700 hover:bg-slate-50 font-semibold transition-colors">Brosur PPDB</a>
+            <a href="#biaya" class="block px-4 py-3 rounded-xl text-slate-700 hover:bg-slate-50 font-semibold transition-colors">Simulasi Biaya</a>
+            <hr class="border-slate-100 my-2">
+            <div class="flex flex-col gap-3 pt-2">
+                <a href="https://wa.me/6282257183771" target="_blank" class="w-full text-center py-3 rounded-xl bg-slate-100 text-slate-800 font-bold text-sm border border-slate-200">
+                    <i class="fa-solid fa-phone mr-2 text-accent-cyan"></i> Hubungi Ustadz Iqbal
+                </a>
+                <a href="#daftar" class="w-full text-center py-3.5 rounded-xl bg-gradient-to-r from-primary-royal to-primary-vibrant text-white font-bold text-sm shadow-md">
+                    Daftar Sekarang
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-28 pb-16 md:pt-40 md:pb-28 overflow-hidden bg-slate-50 geometric-bg">
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-accent-cyan/10 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute top-1/2 right-0 w-80 h-80 bg-primary-royal/5 rounded-full blur-[100px] pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                <!-- Left Content Area -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center text-left gap-2 px-3 py-1.5 rounded-full bg-primary-royal/5 border border-primary-royal/10 text-primary-royal text-xs font-bold uppercase tracking-wider">
+                        <span class="flex h-2 w-2 rounded-full bg-accent-cyan animate-pulse shrink-0"></span>
+                        <span class="leading-tight">Pendaftaran Santri Baru TA 2026/2027 Dibuka</span>
+                    </div>
+                    
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-tight">
+                        Mencetak Generasi Qurani <br class="hidden sm:inline">
+                        <span class="bg-gradient-to-r from-primary-royal to-accent-cyan bg-clip-text text-transparent">Berwawasan Aswaja</span>
+                    </h1>
+                    
+                    <p class="text-sm sm:text-lg text-slate-600 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                        Selamat datang di <strong>Pesantren Ilmu Al Qur'an (PIQ) Singosari, Malang</strong>. Semi-salaf modern berfokus utama pengajaran Al-Qur'an tartil/tajwid bersanad, bahasa Arab aktif, serta kitab kuning intensif untuk membentuk insan berakhlak mulia.
+                    </p>
+
+                    <!-- CTAs with sleek animations -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#daftar" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-primary-royal to-primary-vibrant text-white font-bold text-base text-center shadow-xl shadow-primary-royal/25 hover:shadow-2xl hover:shadow-primary-royal/45 hover:-translate-y-1 transition-all duration-300">
+                            Isi Formulir Minat <i class="fa-solid fa-paper-plane ml-2 text-sm"></i>
+                        </a>
+                        <a href="#brosur" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white border border-slate-200 text-slate-800 font-bold text-base text-center hover:bg-slate-50 hover:border-slate-300 transition-all duration-300">
+                            Lihat Brosur Resmi <i class="fa-solid fa-image ml-2 text-sm text-accent-cyan"></i>
+                        </a>
+                    </div>
+
+                    <!-- Trust Stats Mini Banner -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-slate-200/80 max-w-md mx-auto lg:mx-0 text-center lg:text-left">
+                        <div>
+                            <span class="block text-xl sm:text-2xl font-black text-primary-royal">1978</span>
+                            <span class="block text-[10px] sm:text-xs text-slate-500 font-semibold mt-1">Tahun Berdiri</span>
+                        </div>
+                        <div class="border-x border-slate-200 px-2 sm:px-4">
+                            <span class="block text-xl sm:text-2xl font-black text-primary-royal">Jibril</span>
+                            <span class="block text-[10px] sm:text-xs text-slate-500 font-semibold mt-1">Metode Quran</span>
+                        </div>
+                        <div>
+                            <span class="block text-xl sm:text-2xl font-black text-primary-royal">Global</span>
+                            <span class="block text-[10px] sm:text-xs text-slate-500 font-semibold mt-1">Studi Internasional</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Visual Area: Campus Photo Mockup utilizing IMG_6067 Medium.jpg -->
+                <div class="lg:col-span-5 relative mt-6 lg:mt-0">
+                    <div class="relative mx-auto max-w-[420px] lg:max-w-none">
+                        <!-- Background Decorative Geometry -->
+                        <div class="absolute -inset-4 bg-gradient-to-tr from-accent-cyan to-primary-royal opacity-20 rounded-3xl blur-2xl -z-10 rotate-3"></div>
+                        
+                        <!-- High-Quality Mockup Frame with IMG_6067 Medium.jpg -->
+                        <div class="relative bg-white p-3 sm:p-4 rounded-3xl shadow-2xl border border-slate-100 overflow-hidden group">
+                            <div class="relative h-[320px] sm:h-[460px] w-full rounded-2xl overflow-hidden bg-slate-100">
+                                <img src="IMG_6067 Medium.jpg" 
+                                     alt="Brosur Resmi PIQ Singosari" 
+                                     class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                                     onerror="this.src='https://placehold.co/600x800/0a2540/ffffff?text=PIQ+Singosari+Brosur'">
+                                
+                                <!-- Sleek overlay info card -->
+                                <div class="absolute bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-4 p-3.5 rounded-2xl bg-slate-900/90 backdrop-blur-md text-white border border-white/10">
+                                    <div class="flex items-center gap-3">
+                                        <div class="p-2.5 rounded-lg bg-accent-cyan/20 text-accent-cyan shrink-0">
+                                            <i class="fa-solid fa-users-rays"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-[10px] font-semibold text-slate-300">Pendiri & Pengasuh</p>
+                                            <p class="text-xs sm:text-sm font-extrabold">KHM. Basori Alwi & KH. Luthfi Bashori</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating Micro UI Card -->
+                        <div class="absolute -right-4 top-1/4 bg-white p-3 rounded-2xl shadow-xl border border-slate-100 hidden sm:flex items-center gap-3 animate-bounce" style="animation-duration: 4s;">
+                            <div class="w-9 h-9 rounded-xl bg-cyan-500 flex items-center justify-center text-white shrink-0">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <span class="block text-[10px] text-slate-400 font-semibold">Tipe Pesantren</span>
+                                <span class="block text-xs font-extrabold text-slate-800">Semi Salaf Mandiri</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy & Mission Section (Selayang Pandang) -->
+    <section id="tentang" class="py-16 md:py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-accent-cyan text-sm font-extrabold tracking-widest uppercase block">SELAYANG PANDANG</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900">
+                    Sejarah Singkat & Visi Misi
+                </h2>
+                <div class="w-16 h-1 bg-gradient-to-r from-primary-royal to-accent-cyan mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                <!-- Selayang Pandang Text -->
+                <div class="space-y-6">
+                    <h3 class="text-xl sm:text-2xl font-bold text-primary-royal">Berdiri Sejak 1 Mei 1978</h3>
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                        Pesantren Ilmu Al Qur'an (PIQ) Singosari didirikan pada tanggal <strong>1 Mei 1978</strong> oleh <strong>KHM. Basori Alwi Murtadho</strong> sebagai pesantren semi-salaf dengan fokus utama pengajaran Al-Qur'an, bahasa Arab, dan kitab-kitab klasik yang diajarkan secara intensif.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                        Saat ini PIQ diasuh oleh <strong>KH. Luthfi Bashori</strong>, yang meneguhkan paham <strong>Ahlussunnah wal Jama'ah (Aswaja)</strong> serta mendorong santri menjadi generasi Qurani berintelektual tinggi. Sistem pengajarannya ditunjang pula oleh putra-putra KHM. Basori Alwi seperti KH. M. Anas Basori, Lc. dalam organisasi dan KH. A. Faiz Basori, SE., Ak., MM. dalam penataan keuangan serta ujian akhir Al-Qur'an.
+                    </p>
+                    <div class="p-4 rounded-2xl bg-slate-50 border-l-4 border-accent-cyan">
+                        <p class="text-xs italic text-slate-500 font-medium">
+                            "PIQ sangat terkenal dengan pengembangan metode pengajaran baca Al-Qur'an yaitu Metode Jibril yang kini banyak dikaji oleh berbagai lembaga pendidikan tinggi nasional."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Visi & Misi Visual Layout -->
+                <div class="space-y-6">
+                    <!-- Visi Card -->
+                    <div class="p-6 rounded-2xl bg-gradient-to-br from-primary-royal to-slate-900 text-white shadow-xl">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="p-2 rounded-lg bg-white/10 text-accent-cyan">
+                                <i class="fa-solid fa-eye text-lg"></i>
+                            </div>
+                            <h4 class="font-bold text-lg uppercase tracking-wider">VISI PIQ</h4>
+                        </div>
+                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                            Mewujudkan insan agamis, berakhlak mulia, berilmu, dan bertanggung jawab berdasarkan aqidah ahlussunnah wal jamaah.
+                        </p>
+                    </div>
+
+                    <!-- Misi Card -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 shadow-md">
+                        <div class="flex items-center gap-3 mb-3">
+                            <div class="p-2 rounded-lg bg-primary-royal/5 text-primary-royal">
+                                <i class="fa-solid fa-bullseye text-lg"></i>
+                            </div>
+                            <h4 class="font-bold text-lg text-primary-royal uppercase tracking-wider">MISI PIQ</h4>
+                        </div>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                            Menyelenggarakan segala aktivitas untuk mencapai akhlak & intelektualitas Islami di dalam dan di luar pesantren.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Three Pillars Grid from Brochure -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Pillar 1 -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 hover:shadow-xl transition-all duration-300 border border-slate-100 group">
+                    <div class="w-12 h-12 rounded-2xl bg-primary-royal/5 text-primary-royal flex items-center justify-center text-xl font-bold mb-6 group-hover:bg-primary-royal group-hover:text-white transition-all">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Metode Jibril</h3>
+                    <p class="text-slate-600 leading-relaxed text-xs sm:text-sm">
+                        Sistem pelafalan Al-Qur'an tartil yang khas, mutawatir, dan bersambung sanadnya langsung hingga Rasulullah SAW melalui pendiri KHM. Basori Alwi.
+                    </p>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 hover:shadow-xl transition-all duration-300 border border-slate-100 group">
+                    <div class="w-12 h-12 rounded-2xl bg-primary-royal/5 text-primary-royal flex items-center justify-center text-xl font-bold mb-6 group-hover:bg-primary-royal group-hover:text-white transition-all">
+                        <i class="fa-solid fa-scroll"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Kurikulum Kitab Klasik</h3>
+                    <p class="text-slate-600 leading-relaxed text-xs sm:text-sm">
+                        Kajian mendalam terhadap kitab kuning tradisional seperti Al Adzkar, An Nawadir, hingga Minhajul Qoshidin yang diselenggarakan terjadwal bersama pengasuh.
+                    </p>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="p-6 sm:p-8 rounded-3xl bg-slate-50 hover:shadow-xl transition-all duration-300 border border-slate-100 group">
+                    <div class="w-12 h-12 rounded-2xl bg-primary-royal/5 text-primary-royal flex items-center justify-center text-xl font-bold mb-6 group-hover:bg-primary-royal group-hover:text-white transition-all">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-900 mb-2">Sinergi Internasional</h3>
+                    <p class="text-slate-600 leading-relaxed text-xs sm:text-sm">
+                        Alumni PIQ tersebar melanjutkan pendidikan di pusat keilmuan Islam dunia seperti Amman (Yordania), Hadramaut (Yaman), dan Mesir.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Program Section (Data from IMG_5153 Medium.jpg) -->
+    <section id="program" class="py-16 md:py-24 bg-slate-50 relative geometric-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10 space-y-4">
+                <span class="text-accent-cyan text-sm font-extrabold tracking-widest uppercase block">PROGRAM PENDIDIKAN</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900">Program Utama & Kurikulum</h2>
+                <p class="text-slate-600 text-xs sm:text-base">Membina kemampuan kognitif, kebiasaan berbahasa, serta kedalaman hafalan.</p>
+            </div>
+
+            <!-- Tab Switcher -->
+            <div class="flex justify-center mb-8 sm:mb-12">
+                <div class="inline-flex p-1.5 rounded-2xl bg-slate-200/60 w-full max-w-md sm:max-w-2xl grid grid-cols-3 gap-1">
+                    <button onclick="switchTab('tahfidz')" id="btn-tahfidz" class="tab-btn py-3 px-2 sm:px-6 rounded-xl text-xs sm:text-sm font-bold transition-all duration-300 bg-white text-primary-royal shadow-sm">
+                        Tahfidzul Qur'an
+                    </button>
+                    <button onclick="switchTab('bahasa')" id="btn-bahasa" class="tab-btn py-3 px-2 sm:px-6 rounded-xl text-xs sm:text-sm font-bold transition-all duration-300 text-slate-600 hover:text-primary-royal">
+                        Lokal Bahasa
+                    </button>
+                    <button onclick="switchTab('anjangsana')" id="btn-anjangsana" class="tab-btn py-3 px-2 sm:px-6 rounded-xl text-xs sm:text-sm font-bold transition-all duration-300 text-slate-600 hover:text-primary-royal">
+                        Anjangsana Diniyah
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tab Contents -->
+            <div class="bg-white rounded-3xl p-5 sm:p-10 border border-slate-100 shadow-xl relative min-h-[380px]">
+                
+                <!-- Tahfidz Content -->
+                <div id="tab-content-tahfidz" class="tab-content space-y-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 space-y-5">
+                            <span class="inline-block px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold uppercase">Fokus Utama PIQ</span>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">Program Hafalan Tahfidzul Qur'an</h3>
+                            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                                Sesuai dengan seleksi resmi, ketentuan untuk mengikuti program ini adalah telah lulus ujian Al-Qur'an bin Nadhar (bacaan lurus tajwid) terlebih dahulu, bersedia mematuhi peraturan kegiatan yang dicanangkan penanggung jawab program, serta mendapat izin tertulis dari orang tua/wali santri.
+                            </p>
+                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-700">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> Wisuda Tahfidz Mutqin 30 Juz</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> Bimbingan Setoran Khusus</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> Lulus Ujian Bin Nadhar Terstruktur</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> Pengawasan Sanad Qira'ah</li>
+                            </ul>
+                        </div>
+                        <div class="lg:col-span-5">
+                            <div class="rounded-2xl overflow-hidden h-48 sm:h-64 bg-slate-100 shadow-inner">
+                                <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&q=80&w=800" alt="Tahfidzul Quran" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lokal Bahasa Content -->
+                <div id="tab-content-bahasa" class="tab-content hidden space-y-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 space-y-5">
+                            <span class="inline-block px-3 py-1 rounded-full bg-cyan-50 text-cyan-700 text-xs font-bold uppercase">Komunikasi Global</span>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">Program Lokal Bahasa (Arab & Inggris)</h3>
+                            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                                Program wajib pembiasaan berbicara menggunakan Bahasa Arab aktif dan Bahasa Inggris terapan bagi setiap santri yang berada dalam wilayah Lokal Bahasa. Pembiasaan ini didesain agar santri fasih berkomunikasi secara lisan maupun tulisan.
+                            </p>
+                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-700">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> Hari Wajib Berbahasa (Arab/Inggris)</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> English Club & Arabic Assembly</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> Outbound Praktik Lokal Bahasa</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> Lomba Pidato & Debat Santri</li>
+                            </ul>
+                        </div>
+                        <div class="lg:col-span-5">
+                            <div class="rounded-2xl overflow-hidden h-48 sm:h-64 bg-slate-100 shadow-inner">
+                                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&q=80&w=800" alt="Lokal Bahasa" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Anjangsana Content -->
+                <div id="tab-content-anjangsana" class="tab-content hidden space-y-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 space-y-5">
+                            <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-bold uppercase">Pengabdian & Karakter</span>
+                            <h3 class="text-xl sm:text-2xl font-extrabold text-slate-900">Program Anjangsana Masyarakat</h3>
+                            <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                                Program pengabdian masyarakat yang bersifat wajib bagi santri kelas 6 Madrasah Diniyah. Program ini bertujuan khusus untuk melatih para santri bermasyarakat secara langsung sekaligus sebagai bentuk kontribusi pengabdian riil ilmu pesantren kepada khalayak umum.
+                            </p>
+                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-slate-700">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> Dakwah Lapangan & Mengajar TPQ</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> Pembekalan Santri Khidmah</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> Kerja Bakti & Silaturahmi Tokoh</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-accent-cyan"></i> Latihan Kepemimpinan Sosial</li>
+                            </ul>
+                        </div>
+                        <div class="lg:col-span-5">
+                            <div class="rounded-2xl overflow-hidden h-48 sm:h-64 bg-slate-100 shadow-inner">
+                                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80&w=800" alt="Anjangsana" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Ekstrakurikuler & Prestasi Section (Data from IMG_5153 Medium.jpg) -->
+    <section class="py-16 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Ekstrakurikuler Card -->
+                <div class="p-6 sm:p-10 rounded-3xl bg-slate-50 border border-slate-100">
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-primary-royal mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-star text-accent-cyan"></i> Ekstrakurikuler Pilihan
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-4 bg-white rounded-2xl shadow-sm border border-slate-100/50 flex items-center gap-3">
+                            <span class="p-2.5 rounded-xl bg-cyan-50 text-accent-cyan"><i class="fa-solid fa-bullhorn text-sm"></i></span>
+                            <span class="text-xs sm:text-sm font-bold text-slate-800">Seni Dakwah</span>
+                        </div>
+                        <div class="p-4 bg-white rounded-2xl shadow-sm border border-slate-100/50 flex items-center gap-3">
+                            <span class="p-2.5 rounded-xl bg-cyan-50 text-accent-cyan"><i class="fa-solid fa-music text-sm"></i></span>
+                            <span class="text-xs sm:text-sm font-bold text-slate-800">Seni Baca Qashidah</span>
+                        </div>
+                        <div class="p-4 bg-white rounded-2xl shadow-sm border border-slate-100/50 flex items-center gap-3">
+                            <span class="p-2.5 rounded-xl bg-cyan-50 text-accent-cyan"><i class="fa-solid fa-pen-fancy text-sm"></i></span>
+                            <span class="text-xs sm:text-sm font-bold text-slate-800">Kaligrafi Arab</span>
+                        </div>
+                        <div class="p-4 bg-white rounded-2xl shadow-sm border border-slate-100/50 flex items-center gap-3">
+                            <span class="p-2.5 rounded-xl bg-cyan-50 text-accent-cyan"><i class="fa-solid fa-microphone-lines text-sm"></i></span>
+                            <span class="text-xs sm:text-sm font-bold text-slate-800">Seni Baca Al-Quran Bil Ghina</span>
+                        </div>
+                        <div class="p-4 bg-white rounded-2xl shadow-sm border border-slate-100/50 flex items-center gap-3">
+                            <span class="p-2.5 rounded-xl bg-cyan-50 text-accent-cyan"><i class="fa-solid fa-language text-sm"></i></span>
+                            <span class="text-xs sm:text-sm font-bold text-slate-800">English Club</span>
+                        </div>
+                        <div class="p-4 bg-white rounded-2xl shadow-sm border border-slate-100/50 flex items-center gap-3">
+                            <span class="p-2.5 rounded-xl bg-cyan-50 text-accent-cyan"><i class="fa-solid fa-table-tennis-paddle-ball text-sm"></i></span>
+                            <span class="text-xs sm:text-sm font-bold text-slate-800">Olahraga (Futsal & Tenis)</span>
+                        </div>
+                        <div class="p-4 bg-white rounded-2xl shadow-sm border border-slate-100/50 flex items-center gap-3 col-span-1 sm:col-span-2">
+                            <span class="p-2.5 rounded-xl bg-cyan-50 text-accent-cyan"><i class="fa-solid fa-shield-halved text-sm"></i></span>
+                            <span class="text-xs sm:text-sm font-bold text-slate-800">Pencak Organisasi (PO) & Pencak Silat</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prestasi Terakhir Card -->
+                <div class="p-6 sm:p-10 rounded-3xl bg-slate-50 border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl sm:text-2xl font-extrabold text-primary-royal mb-6 flex items-center gap-2">
+                            <i class="fa-solid fa-trophy text-amber-500"></i> Prestasi Gemilang Santri
+                        </h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-3">
+                                <div class="p-1.5 bg-cyan-100 text-cyan-700 rounded-full shrink-0 mt-1"><i class="fa-solid fa-medal text-xs"></i></div>
+                                <p class="text-xs sm:text-sm text-slate-700"><strong>Medali Perak & Perunggu</strong> Olimpiade Bahasa Arab Tingkat Nasional.</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="p-1.5 bg-cyan-100 text-cyan-700 rounded-full shrink-0 mt-1"><i class="fa-solid fa-medal text-xs"></i></div>
+                                <p class="text-xs sm:text-sm text-slate-700"><strong>3 Medali Emas</strong> Kejurprov Lumajang (Cabang Pencak Organisasi Tingkat Jatim).</p>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <div class="p-1.5 bg-cyan-100 text-cyan-700 rounded-full shrink-0 mt-1"><i class="fa-solid fa-medal text-xs"></i></div>
+                                <p class="text-xs sm:text-sm text-slate-700"><strong>4 Medali Emas</strong> Kejurda Piala KONI V Batu (Cabang Pencak Organisasi Tingkat Jatim).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Highlight Badge -->
+                    <div class="mt-8 p-4 bg-emerald-50 rounded-2xl border border-emerald-200/50 text-emerald-800 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-100 flex items-center justify-center shrink-0"><i class="fa-solid fa-certificate"></i></div>
+                        <p class="text-xs font-semibold">Tercatat aktif dalam kejuaraan wilayah Jawa Timur dan kontingen bahasa Arab Nasional.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Jadwal Kegiatan & Tazkiyatun Nufus Section (Data from IMG_6066 Medium.jpg) -->
+    <section id="jadwal" class="py-16 md:py-24 bg-slate-50 relative geometric-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-accent-cyan text-sm font-extrabold tracking-widest uppercase block">KEGIATAN RUTIN</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900">Jadwal Pengajian & Wirid Harian</h2>
+                <p class="text-slate-600 text-xs sm:text-base">Membangun disiplin waktu, konsistensi kajian ilmiah, dan kebersihan jiwa (Tazkiyatun Nufus).</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Timeline Pengajian Madrasah Diniyyah -->
+                <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl border border-slate-100 shadow-xl space-y-6">
+                    <h3 class="text-lg sm:text-xl font-bold text-primary-royal flex items-center gap-2">
+                        <i class="fa-solid fa-clock-rotate-left text-accent-cyan"></i> Jadwal Madrasah Diniyyah Harian
+                    </h3>
+                    <div class="space-y-4 relative border-l border-slate-200 pl-4 sm:pl-6 ml-2">
+                        <div class="relative">
+                            <span class="absolute -left-7 sm:-left-9 top-1 w-4 h-4 rounded-full bg-accent-cyan border-4 border-white shadow"></span>
+                            <span class="block text-[11px] font-bold text-slate-400">04.00 - 05.00</span>
+                            <span class="block text-xs sm:text-sm font-bold text-slate-800">Pengajian Kelas Quran & Tafsir</span>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-7 sm:-left-9 top-1 w-4 h-4 rounded-full bg-slate-400 border-4 border-white shadow"></span>
+                            <span class="block text-[11px] font-bold text-slate-400">05.00 - 06.00</span>
+                            <span class="block text-xs sm:text-sm font-bold text-slate-800">Pengajian Bahasa Arab Aktif</span>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-7 sm:-left-9 top-1 w-4 h-4 rounded-full bg-slate-400 border-4 border-white shadow"></span>
+                            <span class="block text-[11px] font-bold text-slate-400">07.00 - 09.00</span>
+                            <span class="block text-xs sm:text-sm font-bold text-slate-800">Kajian Kitab Khusus (Bagi yang tidak sekolah formal)</span>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-7 sm:-left-9 top-1 w-4 h-4 rounded-full bg-slate-400 border-4 border-white shadow"></span>
+                            <span class="block text-[11px] font-bold text-slate-400">12.00 - 15.30</span>
+                            <span class="block text-xs sm:text-sm font-bold text-slate-800">Istirahat Siang & Sholat Dzuhur Berjamaah</span>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-7 sm:-left-9 top-1 w-4 h-4 rounded-full bg-slate-400 border-4 border-white shadow"></span>
+                            <span class="block text-[11px] font-bold text-slate-400">15.30 - 17.00</span>
+                            <span class="block text-xs sm:text-sm font-bold text-slate-800">Shalat Ashar, Pembacaan Wirid Harian, & Pengajian Diniyah</span>
+                        </div>
+                        <div class="relative">
+                            <span class="absolute -left-7 sm:-left-9 top-1 w-4 h-4 rounded-full bg-accent-cyan border-4 border-white shadow"></span>
+                            <span class="block text-[11px] font-bold text-slate-400">17.30 - 21.00</span>
+                            <span class="block text-xs sm:text-sm font-bold text-slate-800">Shalat Maghrib-Isya, Wirid Thariqah, & Pengajian Madrasah Diniyah Malam</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kajian Rutin Pengasuh & Tazkiyatun Nufus -->
+                <div class="lg:col-span-5 space-y-6">
+                    <!-- Kajian Pengasuh -->
+                    <div class="bg-white p-6 rounded-3xl border border-slate-100 shadow-xl space-y-4">
+                        <h3 class="text-base sm:text-lg font-bold text-primary-royal flex items-center gap-2">
+                            <i class="fa-solid fa-user-tie text-accent-cyan"></i> Bersama Pengasuh (KH. Luthfi Bashori)
+                        </h3>
+                        <ul class="space-y-3 text-xs sm:text-sm text-slate-600">
+                            <li class="flex justify-between border-b border-slate-100 pb-1.5">
+                                <span>Kajian Kitab Al Adzkar</span>
+                                <span class="font-bold text-primary-vibrant text-[11px]">Senin Ba'da Maghrib</span>
+                            </li>
+                            <li class="flex justify-between border-b border-slate-100 pb-1.5">
+                                <span>Kajian Kitab An Nawadir</span>
+                                <span class="font-bold text-primary-vibrant text-[11px]">Rabu Ba'da Maghrib</span>
+                            </li>
+                            <li class="flex justify-between border-b border-slate-100 pb-1.5">
+                                <span>Tanya Jawab Tematik</span>
+                                <span class="font-bold text-primary-vibrant text-[11px]">Kamis Jam 05.00</span>
+                            </li>
+                            <li class="flex justify-between">
+                                <span class="pr-2">Al-Bashiroh ("Minhajul Qoshidin")</span>
+                                <span class="font-bold text-primary-vibrant text-[11px] shrink-0 text-right">Ahad Jam 07.30 (Umum)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Tazkiyatun Nufus Wirid List -->
+                    <div class="bg-white p-6 rounded-3xl border border-slate-100 shadow-xl space-y-4">
+                        <h3 class="text-base sm:text-lg font-bold text-primary-royal flex items-center gap-2">
+                            <i class="fa-solid fa-heart-pulse text-accent-cyan"></i> Pembacaan Wirid & Maulid (Tazkiyatun Nufus)
+                        </h3>
+                        <div class="grid grid-cols-2 gap-2 text-[11px] sm:text-xs text-slate-600">
+                            <div class="p-2 bg-slate-50 rounded-lg"><strong>Khatmil Quran</strong>: Senin Ba'da Isya'</div>
+                            <div class="p-2 bg-slate-50 rounded-lg"><strong>Maulid Habsyi</strong>: Jumat Ba'da Ashar</div>
+                            <div class="p-2 bg-slate-50 rounded-lg"><strong>Maulid Ad Diba'i</strong>: Kamis Ba'da Isya'</div>
+                            <div class="p-2 bg-slate-50 rounded-lg"><strong>Hadrah Basaudan</strong>: Selasa Pagi</div>
+                            <div class="p-2 bg-slate-50 rounded-lg"><strong>Ratib Al Haddad</strong>: Malam Sabtu</div>
+                            <div class="p-2 bg-slate-50 rounded-lg"><strong>Ratib Al Attas</strong>: Ba'da Ashar</div>
+                            <div class="p-2 bg-slate-50 rounded-lg"><strong>Qasidah Burdah</strong>: Dibaca Setiap Hari</div>
+                            <div class="p-2 bg-slate-50 rounded-lg"><strong>Hizbun Nashar</strong>: Waktu Insidental</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Official Brochure Showcase (Using IMG_6067 Medium.jpg, IMG_5153 Medium.jpg, IMG_6066 Medium.jpg) -->
+    <section id="brosur" class="py-16 md:py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <span class="text-accent-cyan text-sm font-extrabold tracking-widest uppercase block">DOKUMEN RESMI</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900">Brosur Penerimaan Santri Baru</h2>
+                <p class="text-slate-600 text-xs sm:text-base">Silakan klik dan lihat lembar brosur penerimaan resmi PIQ Singosari untuk detail pendaftaran.</p>
+            </div>
+
+            <!-- Brochure Gallery Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Brochure 1 -->
+                <div class="group cursor-pointer" onclick="openLightbox('IMG_6067 Medium.jpg', 'Halaman Utama Brosur - Penerimaan Santri Baru')">
+                    <div class="relative rounded-3xl overflow-hidden border border-slate-200 shadow-lg group-hover:shadow-2xl group-hover:-translate-y-1 transition-all duration-300">
+                        <div class="h-[320px] sm:h-[400px] w-full bg-slate-100">
+                            <img src="IMG_6067 Medium.jpg" alt="Brosur Halaman Utama" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                            <div class="text-center">
+                                <span class="p-3 bg-white/20 backdrop-blur rounded-full inline-block mb-2"><i class="fa-solid fa-magnifying-glass-plus text-xl"></i></span>
+                                <span class="block text-xs font-bold uppercase tracking-wider">Perbesar Gambar</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-center text-xs sm:text-sm font-bold text-slate-800 mt-4">Halaman Utama (PPDB TA 2026/2027)</p>
+                </div>
+
+                <!-- Brochure 2 -->
+                <div class="group cursor-pointer" onclick="openLightbox('IMG_5153 Medium.jpg', 'Halaman Program & Prestasi Santri')">
+                    <div class="relative rounded-3xl overflow-hidden border border-slate-200 shadow-lg group-hover:shadow-2xl group-hover:-translate-y-1 transition-all duration-300">
+                        <div class="h-[320px] sm:h-[400px] w-full bg-slate-100">
+                            <img src="IMG_5153 Medium.jpg" alt="Brosur Program Pendidikan" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                            <div class="text-center">
+                                <span class="p-3 bg-white/20 backdrop-blur rounded-full inline-block mb-2"><i class="fa-solid fa-magnifying-glass-plus text-xl"></i></span>
+                                <span class="block text-xs font-bold uppercase tracking-wider">Perbesar Gambar</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-center text-xs sm:text-sm font-bold text-slate-800 mt-4">Program Pendidikan & Ekstrakurikuler</p>
+                </div>
+
+                <!-- Brochure 3 -->
+                <div class="group cursor-pointer" onclick="openLightbox('IMG_6066 Medium.jpg', 'Halaman Informasi Pendaftaran & Visi Misi')">
+                    <div class="relative rounded-3xl overflow-hidden border border-slate-200 shadow-lg group-hover:shadow-2xl group-hover:-translate-y-1 transition-all duration-300">
+                        <div class="h-[320px] sm:h-[400px] w-full bg-slate-100">
+                            <img src="IMG_6066 Medium.jpg" alt="Brosur Informasi Pendaftaran" class="w-full h-full object-cover object-top">
+                        </div>
+                        <div class="absolute inset-0 bg-slate-950/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                            <div class="text-center">
+                                <span class="p-3 bg-white/20 backdrop-blur rounded-full inline-block mb-2"><i class="fa-solid fa-magnifying-glass-plus text-xl"></i></span>
+                                <span class="block text-xs font-bold uppercase tracking-wider">Perbesar Gambar</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-center text-xs sm:text-sm font-bold text-slate-800 mt-4">Ketentuan Pendaftaran & Biaya Resmi</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tuition Fee Estimator Section (Data from IMG_6066 Medium.jpg) -->
+    <section id="biaya" class="py-16 md:py-24 bg-slate-50 relative geometric-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Content Area -->
+                <div class="lg:col-span-5 space-y-6 text-center lg:text-left">
+                    <span class="text-accent-cyan text-sm font-extrabold tracking-widest uppercase block">INFORMASI BIAYA</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900">Simulasi Pembiayaan Masuk Santri</h2>
+                    <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                        Kami menerapkan sistem pendaftaran bergelombang dengan transparansi biaya tanpa tambahan terselubung. Silakan hitung simulasi biaya masuk pesantren berdasarkan waktu kelulusan serta pilihan jenis sekolah di bawah ini.
+                    </p>
+                    <div class="bg-primary-royal text-white p-5 sm:p-6 rounded-3xl space-y-4 shadow-xl text-left">
+                        <div class="flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-white/10 flex items-center justify-center text-lg text-accent-cyan shrink-0">
+                                <i class="fa-solid fa-credit-card"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-extrabold text-sm sm:text-base">Rekening Resmi Pembayaran</h4>
+                                <p class="text-xs text-slate-300 leading-normal mt-1">Bank Syariah Indonesia (BSI) No Rekening: <strong class="text-white">9090090019</strong> atas nama <strong class="text-white">Pesantren Ilmu Al Quran PIQ</strong>.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Form Area: Interactive Calculator Widget -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white p-5 sm:p-10 rounded-3xl border border-slate-100 shadow-2xl relative">
+                        <div class="absolute top-0 right-0 w-20 h-20 bg-accent-cyan/10 rounded-bl-full pointer-events-none"></div>
+                        
+                        <h3 class="text-lg sm:text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+                            <i class="fa-solid fa-calculator text-primary-royal"></i> Kalkulator Administrasi Masuk
+                        </h3>
+
+                        <div class="space-y-6">
+                            <!-- Select Gelombang Pendaftaran -->
+                            <div>
+                                <label class="block text-xs font-extrabold uppercase text-slate-500 mb-2">Pilih Gelombang Pendaftaran</label>
+                                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="calc-gelombang" value="gel1" class="sr-only peer" checked onchange="calculateFeesPIQ()">
+                                        <div class="px-3 py-3 text-center rounded-xl border border-slate-200 peer-checked:border-primary-royal peer-checked:bg-primary-royal/5 text-xs sm:text-sm font-bold text-slate-600 peer-checked:text-primary-royal transition-all active:scale-[0.98]">
+                                            Gelombang 1
+                                            <span class="block text-[9px] font-normal text-slate-400">16 Jan - 28 Feb 2026</span>
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="calc-gelombang" value="gel2" class="sr-only peer" onchange="calculateFeesPIQ()">
+                                        <div class="px-3 py-3 text-center rounded-xl border border-slate-200 peer-checked:border-primary-royal peer-checked:bg-primary-royal/5 text-xs sm:text-sm font-bold text-slate-600 peer-checked:text-primary-royal transition-all active:scale-[0.98]">
+                                            Gelombang 2
+                                            <span class="block text-[9px] font-normal text-slate-400">2 Mar - 30 Apr 2026</span>
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="calc-gelombang" value="gel3" class="sr-only peer" onchange="calculateFeesPIQ()">
+                                        <div class="px-3 py-3 text-center rounded-xl border border-slate-200 peer-checked:border-primary-royal peer-checked:bg-primary-royal/5 text-xs sm:text-sm font-bold text-slate-600 peer-checked:text-primary-royal transition-all active:scale-[0.98]">
+                                            Gelombang 3
+                                            <span class="block text-[9px] font-normal text-slate-400">2 Mei - 30 Juni 2026</span>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Select Status Sekolah -->
+                            <div>
+                                <label class="block text-xs font-extrabold uppercase text-slate-500 mb-2">Apakah Ingin Sekolah Formal Di Dalam Pesantren?</label>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="calc-sekolah" value="luar" class="sr-only peer" checked onchange="calculateFeesPIQ()">
+                                        <div class="px-3 py-3.5 text-center rounded-xl border border-slate-200 peer-checked:border-primary-royal peer-checked:bg-primary-royal/5 text-xs sm:text-sm font-bold text-slate-600 peer-checked:text-primary-royal transition-all active:scale-[0.98]">
+                                            Hanya Pesantren (Tidak Sekolah Dalam)
+                                        </div>
+                                    </label>
+                                    <label class="cursor-pointer">
+                                        <input type="radio" name="calc-sekolah" value="dalam" class="sr-only peer" onchange="calculateFeesPIQ()">
+                                        <div class="px-3 py-3.5 text-center rounded-xl border border-slate-200 peer-checked:border-primary-royal peer-checked:bg-primary-royal/5 text-xs sm:text-sm font-bold text-slate-600 peer-checked:text-primary-royal transition-all active:scale-[0.98]">
+                                            Ingin Sekolah Didalam Pesantren (+1 Juta)
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <hr class="border-slate-100 my-4">
+
+                            <!-- Calculation Output -->
+                            <div class="p-5 rounded-2xl bg-slate-50 border border-slate-100 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                <div class="space-y-1">
+                                    <span class="block text-[10px] text-slate-400 font-bold uppercase">Biaya Formulir</span>
+                                    <span class="block text-base sm:text-lg font-black text-slate-800">Rp 100.000</span>
+                                </div>
+                                <div class="border-t sm:border-t-0 sm:border-l border-slate-200 pt-3 sm:pt-0 sm:pl-4 space-y-1">
+                                    <span class="block text-[10px] text-slate-400 font-bold uppercase">Biaya Uang Masuk</span>
+                                    <span class="block text-base sm:text-lg font-black text-slate-800" id="piq-fee-masuk">Rp 2.500.000</span>
+                                </div>
+                                <div class="border-t sm:border-t-0 sm:border-l border-slate-200 pt-3 sm:pt-0 sm:pl-4 space-y-1">
+                                    <span class="block text-[10px] text-slate-400 font-bold uppercase">Estimasi Total Awal</span>
+                                    <span class="block text-base sm:text-lg font-black text-primary-vibrant" id="piq-fee-total">Rp 2.600.000</span>
+                                </div>
+                            </div>
+
+                            <p class="text-[10px] sm:text-xs text-slate-400 italic text-center">
+                                *Berdasarkan brosur resmi PIQ Singosari TA 2026/2027. Konfirmasi bukti pembayaran dikirim langsung ke panitia.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Direct Consultation Form Section (Data from IMG_6066 Medium.jpg) -->
+    <section id="daftar" class="py-16 md:py-24 bg-slate-900 text-white relative overflow-hidden geometric-bg-dark">
+        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-accent-cyan/15 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute top-0 right-0 w-80 h-80 bg-primary-royal/20 rounded-full blur-[100px] pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 relative">
+            <div class="bg-slate-900/60 backdrop-blur-md p-6 sm:p-12 rounded-3xl border border-white/10 shadow-2xl space-y-8">
+                <div class="text-center space-y-4">
+                    <span class="text-accent-cyan text-sm font-extrabold tracking-widest uppercase block">PENDAFTARAN MINAT ONLINE</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold">Formulir Pengajuan Santri Baru</h2>
+                    <p class="text-slate-400 text-xs sm:text-sm max-w-lg mx-auto leading-relaxed">
+                        Lengkapi data dasar calon santri untuk mendapatkan jadwal wawancara, bimbingan verifikasi formulir, serta panduan survei langsung ke kampus PIQ Singosari.
+                    </p>
+                </div>
+
+                <!-- Registration / Consultation Intake Form -->
+                <form id="piq-consult-form" onsubmit="handlePiqFormSubmission(event)" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-400 mb-2">Nama Lengkap Wali</label>
+                            <input type="text" id="piq-parent-name" required placeholder="Contoh: Bpk. Muhammad" class="w-full px-4 py-3.5 bg-slate-800 border border-slate-700 rounded-xl focus:border-accent-cyan focus:ring-1 focus:ring-accent-cyan outline-none text-slate-100 placeholder-slate-500 text-sm transition-all min-h-[44px]">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-400 mb-2">Nomor WhatsApp Aktif</label>
+                            <input type="tel" id="piq-parent-phone" required placeholder="Contoh: 0812345678" class="w-full px-4 py-3.5 bg-slate-800 border border-slate-700 rounded-xl focus:border-accent-cyan focus:ring-1 focus:ring-accent-cyan outline-none text-slate-100 placeholder-slate-500 text-sm transition-all min-h-[44px]">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-400 mb-2">Nama Lengkap Calon Santri</label>
+                            <input type="text" id="piq-student-name" required placeholder="Contoh: Ahmad Fauzi" class="w-full px-4 py-3.5 bg-slate-800 border border-slate-700 rounded-xl focus:border-accent-cyan focus:ring-1 focus:ring-accent-cyan outline-none text-slate-100 placeholder-slate-500 text-sm transition-all min-h-[44px]">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase text-slate-400 mb-2">Peminatan Sekolah di Dalam Pesantren?</label>
+                            <select id="piq-school-choice" class="w-full px-4 py-3.5 bg-slate-800 border border-slate-700 rounded-xl focus:border-accent-cyan focus:ring-1 focus:ring-accent-cyan outline-none text-slate-300 text-sm transition-all min-h-[44px]">
+                                <option value="Tidak (Hanya Program Pesantren)">Tidak (Hanya Program Pesantren)</option>
+                                <option value="Ya (Sekolah di Dalam Pesantren)">Ya (Sekolah di Dalam Pesantren)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold uppercase text-slate-400 mb-2">Pesan Tambahan / Catatan Riwayat Hafalan Al-Qur'an Santri</label>
+                        <textarea id="piq-extra-notes" rows="3" placeholder="Sebutkan jika anak Anda sudah memiliki hafalan juz tertentu atau pernah mondok sebelumnya..." class="w-full px-4 py-3.5 bg-slate-800 border border-slate-700 rounded-xl focus:border-accent-cyan focus:ring-1 focus:ring-accent-cyan outline-none text-slate-100 placeholder-slate-500 text-sm transition-all"></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="text-center pt-2">
+                        <button type="submit" class="w-full sm:w-auto px-10 py-4 bg-gradient-to-r from-accent-cyan to-primary-vibrant text-white font-extrabold text-base rounded-2xl shadow-xl hover:shadow-2xl hover:shadow-accent-cyan/20 hover:-translate-y-0.5 transition-all duration-200">
+                            Kirim Formulir via WhatsApp <i class="fa-solid fa-paper-plane ml-2 text-sm"></i>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-slate-950 text-slate-400 pt-16 pb-24 lg:pb-8 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 mb-12">
+                
+                <!-- Brand Info -->
+                <div class="lg:col-span-5 space-y-6">
+                    <a href="#" class="flex items-center space-x-3 group">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary-royal to-accent-cyan flex items-center justify-center text-white shadow-lg">
+                            <i class="fa-solid fa-mosque text-lg"></i>
+                        </div>
+                        <div>
+                            <span class="block text-base font-extrabold text-white tracking-tight uppercase leading-none">PIQ Singosari</span>
+                            <span class="block text-[10px] font-semibold text-accent-cyan tracking-widest mt-0.5">PESANTREN ILMU AL QUR'AN</span>
+                        </div>
+                    </a>
+                    <p class="text-xs sm:text-sm leading-relaxed text-slate-400">
+                        Lembaga semi-salaf unggulan fokus Al-Qur'an, bahasa Arab aktif, serta kitab klasik. Mengusung metode Jibril dan berpegang teguh pada manhaj Ahlussunnah Wal Jama'ah (Aswaja).
+                    </p>
+                    <div class="flex items-center space-x-4">
+                        <a href="https://www.piqsingosari.com" target="_blank" class="w-10 h-10 rounded-xl bg-slate-900 flex items-center justify-center text-slate-400 hover:text-white hover:bg-slate-800 transition-all" aria-label="Website"><i class="fa-solid fa-globe text-lg"></i></a>
+                        <a href="https://www.instagram.com/piqsingosari" target="_blank" class="w-10 h-10 rounded-xl bg-slate-900 flex items-center justify-center text-slate-400 hover:text-white hover:bg-slate-800 transition-all" aria-label="Instagram"><i class="fa-brands fa-instagram text-lg"></i></a>
+                        <a href="https://www.youtube.com/@PIQSingosari" target="_blank" class="w-10 h-10 rounded-xl bg-slate-900 flex items-center justify-center text-slate-400 hover:text-white hover:bg-slate-800 transition-all" aria-label="Youtube"><i class="fa-brands fa-youtube text-lg"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick links -->
+                <div class="lg:col-span-3 lg:pl-8 space-y-4">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Navigasi Utama</h4>
+                    <ul class="space-y-2.5 text-xs sm:text-sm">
+                        <li><a href="#tentang" class="hover:text-white transition-colors">Selayang Pandang</a></li>
+                        <li><a href="#program" class="hover:text-white transition-colors">Program Utama</a></li>
+                        <li><a href="#jadwal" class="hover:text-white transition-colors">Jadwal Harian</a></li>
+                        <li><a href="#brosur" class="hover:text-white transition-colors">Brosur Resmi</a></li>
+                        <li><a href="#biaya" class="hover:text-white transition-colors">Simulasi Biaya</a></li>
+                    </ul>
+                </div>
+
+                <!-- Location Info -->
+                <div class="lg:col-span-4 space-y-4">
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider">Lokasi & Kontak</h4>
+                    <ul class="space-y-3 text-xs sm:text-sm">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-accent-cyan mt-1 shrink-0"></i>
+                            <span>Jl. Raya 107 Singosari, Malang, Kode Pos 65153, Jawa Timur, Indonesia</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-accent-cyan shrink-0"></i>
+                            <span>info@piqsingosari.com</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone text-accent-cyan shrink-0"></i>
+                            <span>+62 822-5718-3771 (Ustadz Iqbal Alfin Hilabi)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="border-slate-900 my-8">
+
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-center text-xs text-slate-500">
+                <span>&copy; 2026 Pesantren Ilmu Al Qur'an (PIQ) Singosari. Hak Cipta Dilindungi.</span>
+                <span>Mencetak Generasi Qurani Berwawasan Aswaja</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Floating Action Bar -->
+    <div class="fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200/80 p-3 flex gap-3 lg:hidden shadow-[0_-4px_16px_rgba(0,0,0,0.06)]">
+        <a href="https://wa.me/6282257183771" target="_blank" class="flex-1 flex items-center justify-center gap-2 py-3 bg-slate-100 text-slate-800 rounded-xl font-bold text-sm border border-slate-200/80 active:bg-slate-200 transition-colors min-h-[44px]">
+            <i class="fa-solid fa-phone text-accent-cyan"></i> Hubungi Panitia
+        </a>
+        <a href="#daftar" class="flex-1 flex items-center justify-center gap-2 py-3 bg-gradient-to-r from-primary-royal to-primary-vibrant text-white rounded-xl font-bold text-sm shadow-md active:opacity-90 transition-opacity min-h-[44px]">
+            Daftar PPDB 2026
+        </a>
+    </div>
+
+    <!-- Custom Dialog Modal (Submission Successful) -->
+    <div id="custom-modal" class="hidden fixed inset-0 z-[100] flex items-center justify-center p-4">
+        <div class="absolute inset-0 bg-slate-950/70 backdrop-blur-sm" onclick="closeModal()"></div>
+        <div class="bg-white rounded-3xl p-6 sm:p-8 max-w-md w-full relative z-10 border border-slate-100 shadow-2xl text-center space-y-5 animate-scale-up">
+            <div class="w-16 h-16 rounded-full bg-green-500/10 text-green-500 flex items-center justify-center text-3xl mx-auto">
+                <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div class="space-y-2">
+                <h3 class="text-xl font-extrabold text-slate-900" id="modal-title">Formulir Terkirim!</h3>
+                <p class="text-slate-600 text-sm leading-relaxed" id="modal-desc">
+                    Terima kasih. Anda akan diarahkan ke WhatsApp Panitia PPDB PIQ Singosari untuk konfirmasi akhir berkas.
+                </p>
+            </div>
+            <div>
+                <button onclick="closeModal()" class="w-full py-3.5 bg-primary-royal text-white font-bold text-sm rounded-xl shadow-lg hover:bg-primary-vibrant transition-all">
+                    Selesai & Tutup
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div id="gallery-lightbox" class="hidden fixed inset-0 z-[100] flex flex-col items-center justify-center p-4">
+        <div class="absolute inset-0 bg-slate-950/90 backdrop-blur-md" onclick="closeLightbox()"></div>
+        <div class="relative z-10 max-w-4xl w-full flex flex-col items-center">
+            <!-- Close Button -->
+            <button onclick="closeLightbox()" class="absolute -top-12 right-0 text-white hover:text-accent-cyan text-2xl font-bold flex items-center gap-1.5 focus:outline-none">
+                <i class="fa-solid fa-xmark"></i> <span class="text-xs font-semibold uppercase tracking-wider">Tutup</span>
+            </button>
+            <!-- Image Frame -->
+            <div class="bg-slate-900 rounded-2xl overflow-hidden border border-white/10 shadow-2xl max-h-[80vh] flex items-center justify-center">
+                <img id="lightbox-img" src="" alt="Zoomed Brochure" class="max-w-full max-h-[75vh] object-contain">
+            </div>
+            <!-- Title -->
+            <p id="lightbox-caption" class="text-white text-center text-sm font-semibold mt-4 bg-slate-900/60 px-4 py-2 rounded-full border border-white/5"></p>
+        </div>
+    </div>
+
+    <script>
+        // Sticky Header Control
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-md', 'py-1');
+                header.classList.remove('shadow-sm');
+            } else {
+                header.classList.add('shadow-sm');
+                header.classList.remove('shadow-md', 'py-1');
+            }
+        });
+
+        // Mobile Drawer Controller
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileDrawer.classList.toggle('open');
+            const icon = mobileMenuBtn.querySelector('i');
+            if (mobileDrawer.classList.contains('open')) {
+                icon.className = 'fa-solid fa-xmark text-xl transition-transform duration-200 rotate-90 text-primary-vibrant';
+            } else {
+                icon.className = 'fa-solid fa-bars-staggered text-xl transition-transform duration-200';
+            }
+        });
+
+        // Close Drawer when a link is clicked
+        const drawerLinks = mobileDrawer.querySelectorAll('a');
+        drawerLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileDrawer.classList.remove('open');
+                const icon = mobileMenuBtn.querySelector('i');
+                icon.className = 'fa-solid fa-bars-staggered text-xl';
+            });
+        });
+
+        // Interactive Program Tab Switcher
+        function switchTab(tabName) {
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(el => el.classList.add('hidden'));
+
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-white', 'text-primary-royal', 'shadow-sm');
+                btn.classList.add('text-slate-600');
+            });
+
+            const activeContent = document.getElementById(`tab-content-${tabName}`);
+            activeContent.classList.remove('hidden');
+
+            const activeBtn = document.getElementById(`btn-${tabName}`);
+            activeBtn.classList.add('bg-white', 'text-primary-royal', 'shadow-sm');
+            activeBtn.classList.remove('text-slate-600');
+        }
+
+        // PIQ Singosari Tuition Fee Estimator Logic
+        function calculateFeesPIQ() {
+            const gelombang = document.querySelector('input[name="calc-gelombang"]:checked').value;
+            const sekolah = document.querySelector('input[name="calc-sekolah"]:checked').value;
+
+            let baseFee = 2500000; // Default Gelombang 1
+            const formulirFee = 100000; // Fixed formulir fee
+
+            if (gelombang === 'gel2') {
+                baseFee = 3000000;
+            } else if (gelombang === 'gel3') {
+                baseFee = 3500000;
+            }
+
+            // If choosing to school inside the boarding school
+            let extraSchoolFee = 0;
+            if (sekolah === 'dalam') {
+                extraSchoolFee = 1000000;
+            }
+
+            const totalMasuk = baseFee + extraSchoolFee;
+            const totalAwal = totalMasuk + formulirFee;
+
+            // Render Output
+            document.getElementById('piq-fee-masuk').textContent = formatCurrency(totalMasuk);
+            document.getElementById('piq-fee-total').textContent = formatCurrency(totalAwal);
+        }
+
+        function formatCurrency(number) {
+            return new Intl.NumberFormat('id-ID', {
+                style: 'currency',
+                currency: 'IDR',
+                minimumFractionDigits: 0
+            }).format(number);
+        }
+
+        // Initialize calculator fees on load
+        window.addEventListener('DOMContentLoaded', () => {
+            calculateFeesPIQ();
+        });
+
+        // Gallery Lightbox Modal Controls
+        function openLightbox(imgSrc, captionText) {
+            document.getElementById('lightbox-img').src = imgSrc;
+            document.getElementById('lightbox-caption').textContent = captionText;
+            document.getElementById('gallery-lightbox').classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('gallery-lightbox').classList.add('hidden');
+        }
+
+        // Custom Modal Dialog controller (Safely avoids system alert)
+        function openModal(title, desc) {
+            document.getElementById('modal-title').innerText = title;
+            document.getElementById('modal-desc').innerText = desc;
+            
+            const modal = document.getElementById('custom-modal');
+            modal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('custom-modal');
+            modal.classList.add('hidden');
+        }
+
+        // Intake Form Handler with Whatsapp Redirect
+        function handlePiqFormSubmission(event) {
+            event.preventDefault();
+
+            const pName = document.getElementById('piq-parent-name').value;
+            const pPhone = document.getElementById('piq-parent-phone').value;
+            const sName = document.getElementById('piq-student-name').value;
+            const schoolChoice = document.getElementById('piq-school-choice').value;
+            const extraNotes = document.getElementById('piq-extra-notes').value;
+
+            // Construct Whatsapp Message
+            const whatsappText = `Assalamualaikum Wr. Wb. Panitia PPDB PIQ Singosari,%0A%0ASaya ingin mendaftarkan calon santri baru:%0ANama Wali: ${pName}%0ANo. WA: ${pPhone}%0ANama Calon Santri: ${sName}%0ASekolah didalam Pesantren: ${schoolChoice}%0ACatatan Tambahan: ${extraNotes}%0A%0AMohon panduan untuk langkah pembayaran formulir dan verifikasi selanjutnya. Terima kasih.`;
+            
+            const targetPhone = "6282257183771"; // Official Ustadz Iqbal CP
+            const waUrl = `https://wa.me/${targetPhone}?text=${whatsappText}`;
+
+            // Show custom modal and redirect user
+            const successTitle = "Mengalihkan ke WhatsApp!";
+            const successDesc = `Assalamualaikum, ${pName}. Formulir Anda telah dipersiapkan. Halaman ini akan otomatis membuka kontak WhatsApp Ustadz Iqbal Alfin Hilabi (+62 822-5718-3771) untuk menyelesaikan pendaftaran.`;
+
+            openModal(successTitle, successDesc);
+
+            setTimeout(() => {
+                window.open(waUrl, '_blank');
+            }, 2500);
+
+            // Reset form fields
+            document.getElementById('piq-consult-form').reset();
+            calculateFeesPIQ();
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+/* Scan the landing page for utility classes */
+@source "./landing_page_piq_singosari.html";
+
+/* ---------------------------------------------------------------------------
+   Tailwind v4 CSS-first theme configuration
+   (replaces the old `tailwind.config = {}` JS block from the v3 Play CDN)
+--------------------------------------------------------------------------- */
+@theme {
+  /* Brand colors */
+  --color-primary-50: #f0fdf4;
+  --color-primary-100: #dcfce7;
+  --color-primary-800: #064e3b;
+  --color-primary-deep: #0f172a;   /* Dark Slate background */
+  --color-primary-royal: #0a2540;  /* Deep Corporate Royal Blue */
+  --color-primary-vibrant: #0066cc;/* Vibrant Blue for CTA */
+  --color-accent-cyan: #00d2c4;    /* Fresh Cyan Accent */
+  --color-accent-teal: #0d9488;
+
+  /* Fonts */
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-arabic: "Cairo", serif;
+
+  /* Custom animation used by the success modal */
+  --animate-scale-up: scaleUp 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Base
+--------------------------------------------------------------------------- */
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #fafcff;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Component / utility styles (migrated from the inline <style> block)
+--------------------------------------------------------------------------- */
+@layer components {
+  /* Islamic geometric pattern overlays */
+  .geometric-bg {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath d='M40 0l10 30h30L55 50l15 30-30-20-30 20 15-30L0 30h30z' fill='%230a2540' fill-opacity='0.02' fill-rule='evenodd'/%3E%3C/svg%3E");
+  }
+  .geometric-bg-dark {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath d='M40 0l10 30h30L55 50l15 30-30-20-30 20 15-30L0 30h30z' fill='%2300d2c4' fill-opacity='0.04' fill-rule='evenodd'/%3E%3C/svg%3E");
+  }
+
+  .glassmorphism {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+  }
+
+  /* Hide scrollbar */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  /* Dynamic mobile drawer animation */
+  #mobile-drawer {
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+  }
+  #mobile-drawer.open {
+    max-height: 600px;
+    opacity: 1;
+    padding-top: 1rem;
+    padding-bottom: 1.5rem;
+  }
+}
